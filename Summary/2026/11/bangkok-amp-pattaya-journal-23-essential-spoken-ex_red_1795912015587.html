@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="referrer" content="no-referrer" />
+  <title>BANGKOK &amp; PATTAYA JOURNAL — 23 Essential Spoken Expressions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F5F0E1;
+      --surface: #FAF7EE;
+      --surface-tint: #E5EBDD;
+      --ink: #1C1E1B;
+      --ink-secondary: #535850;
+      --ink-muted: #848980;
+      --accent: #2C4A3B;
+      --accent-soft: rgba(44, 74, 59, 0.11);
+      --rust: #9A4D36;
+      --rule: rgba(28, 30, 27, 0.14);
+      --rule-strong: rgba(28, 30, 27, 0.72);
+      --mark-bg: #E5EBDD;
+      --mark-ink: #1E3A2C;
+      --shadow: 0 1px 2px rgba(28, 30, 27, 0.04);
+      --font-serif: "Cormorant Garamond", "Georgia", "Songti SC", "Noto Serif SC", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --base-size: 16px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #161816;
+      --surface: #1D201D;
+      --surface-tint: #252B25;
+      --ink: #E8E3D5;
+      --ink-secondary: #A9AEA5;
+      --ink-muted: #767B73;
+      --accent: #8FB39C;
+      --accent-soft: rgba(143, 179, 156, 0.14);
+      --rust: #D4886E;
+      --rule: rgba(232, 227, 213, 0.13);
+      --rule-strong: rgba(232, 227, 213, 0.65);
+      --mark-bg: rgba(143, 179, 156, 0.18);
+      --mark-ink: #C5DFCE;
+      --shadow: none;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: var(--base-size);
+      background: var(--bg);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      transition: background-color 0.28s ease, color 0.28s ease;
+      padding-bottom: env(safe-area-inset-bottom, 24px);
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 24px 72px;
+    }
+
+    /* Masthead */
+    .masthead {
+      padding-top: 28px;
+      padding-bottom: 24px;
+      border-bottom: 3px double var(--rule-strong);
+    }
+
+    .cover-header {
+      padding: 12px 0 8px;
+      text-align: center;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .cover-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem, 7.5vw, 4.4rem);
+      font-weight: 600;
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .cover-title em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .cover-deck {
+      max-width: 560px;
+      margin: 0 auto;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      line-height: 1.7;
+    }
+
+    .editorial-stats {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+      gap: 8px;
+    }
+
+    .stat-num {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .stat-label {
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    /* Sticky Utility Navigation */
+    .sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      margin: 0 -24px 28px;
+      padding: 10px 24px;
+      background: color-mix(in srgb, var(--bg) 90%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .toolbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .chapter-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding: 2px 0;
+    }
+
+    .chapter-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-pill {
+      flex: 0 0 auto;
+      text-decoration: none;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--ink-secondary);
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--rule);
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-pill:hover,
+    .nav-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FAF7EE;
+    }
+
+    [data-theme="dark"] .nav-pill:hover,
+    [data-theme="dark"] .nav-pill.active {
+      color: #161816;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .ctrl-btn {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 500;
+      height: 30px;
+      padding: 0 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .ctrl-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .ctrl-btn.is-active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Section Headers */
+    .chapter {
+      margin-top: 42px;
+      scroll-margin-top: 66px;
+    }
+
+    .chapter:first-of-type {
+      margin-top: 8px;
+    }
+
+    .chapter-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 12px;
+      margin-bottom: 8px;
+      border-bottom: 2px solid var(--rule-strong);
+    }
+
+    .chapter-title-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .chapter-roman {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--rust);
+    }
+
+    .chapter-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .chapter-cn {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    /* Editorial Entry */
+    .entry {
+      padding: 26px 0 28px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .entry:last-child {
+      border-bottom: none;
+    }
+
+    .entry-top {
+      display: grid;
+      grid-template-columns: 54px 1fr;
+      gap: 14px;
+      align-items: start;
+      margin-bottom: 18px;
+    }
+
+    .entry-index {
+      font-family: var(--font-serif);
+      font-size: 2.35rem;
+      font-weight: 500;
+      line-height: 0.88;
+      color: var(--ink-muted);
+      opacity: 0.58;
+      letter-spacing: -0.03em;
+      user-select: none;
+    }
+
+    .entry-heading {
+      min-width: 0;
+    }
+
+    .phrase-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .phrase-en {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 4.2vw, 1.9rem);
+      font-weight: 700;
+      line-height: 1.18;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      word-break: break-word;
+    }
+
+    .phrase-speak,
+    .line-speak {
+      position: relative;
+      flex-shrink: 0;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      border-radius: 50%;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .phrase-speak {
+      width: 34px;
+      height: 34px;
+    }
+
+    .line-speak {
+      margin-top: 2px;
+      width: 30px;
+      height: 30px;
+    }
+
+    .phrase-speak:hover,
+    .line-speak:hover,
+    .phrase-speak.speaking,
+    .line-speak.speaking,
+    .phrase-speak.loading,
+    .line-speak.loading {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .phrase-speak.loading::after,
+    .line-speak.loading::after {
+      content: "";
+      position: absolute;
+      inset: 2px;
+      border-radius: 50%;
+      border: 1.6px solid transparent;
+      border-top-color: var(--accent);
+      animation: ttsSpin 0.8s linear infinite;
+    }
+
+    @keyframes ttsSpin {
+      to { transform: rotate(360deg); }
+    }
+
+    .phrase-speak.speaking,
+    .line-speak.speaking {
+      animation: speakPulse 1.3s ease-in-out infinite;
+    }
+
+    @keyframes speakPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 var(--accent-soft);
+      }
+      50% {
+        box-shadow: 0 0 0 5px transparent;
+      }
+    }
+
+    .phrase-cn {
+      margin-top: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .phrase-cn::before {
+      content: "";
+      display: inline-block;
+      width: 14px;
+      height: 1px;
+      background: var(--rust);
+    }
+
+    /* Examples Column */
+    .examples {
+      margin-left: 68px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .example-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-left: 2.5px solid var(--accent);
+      border-radius: 2px 8px 8px 2px;
+      padding: 13px 16px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .example-card:hover {
+      border-left-color: var(--rust);
+    }
+
+    .example-en-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .example-en {
+      font-size: 0.98rem;
+      line-height: 1.62;
+      color: var(--ink);
+      font-weight: 400;
+    }
+
+    .example-en mark {
+      background: var(--mark-bg);
+      color: var(--mark-ink);
+      font-weight: 600;
+      padding: 1px 5px;
+      border-radius: 3px;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .example-cn {
+      margin-top: 6px;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      transition: filter 0.22s ease, opacity 0.22s ease;
+    }
+
+    /* Hide Chinese Mode (Tap to reveal) */
+    body.hide-cn .example-cn {
+      filter: blur(5px);
+      opacity: 0.32;
+      user-select: none;
+      cursor: pointer;
+    }
+
+    body.hide-cn .example-cn.revealed {
+      filter: none;
+      opacity: 1;
+      user-select: text;
+    }
+
+    /* Colophon Footer */
+    .colophon {
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 3px double var(--rule-strong);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .colophon-brand {
+      display: inline-flex;
+      align-items: baseline;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .colophon strong {
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      font-style: italic;
+      text-transform: none;
+      letter-spacing: 0.02em;
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    /* Subtle non-intrusive status toast */
+    .tts-toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%) translateY(12px);
+      z-index: 60;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 0.76rem;
+      letter-spacing: 0.03em;
+      padding: 7px 14px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      max-width: calc(100vw - 32px);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .tts-toast.show {
+      opacity: 0.92;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Mobile Optimization */
+    @media (max-width: 640px) {
+      .page {
+        padding: 0 16px 56px;
+      }
+
+      .masthead {
+        padding-top: 20px;
+        padding-bottom: 18px;
+      }
+
+      .cover-header {
+        padding: 8px 0 6px;
+      }
+
+      .cover-deck {
+        font-size: 0.88rem;
+      }
+
+      .sticky-bar {
+        margin: 0 -16px 20px;
+        padding: 9px 16px;
+      }
+
+      .toolbar-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+
+      .controls {
+        justify-content: flex-end;
+      }
+
+      .chapter {
+        margin-top: 34px;
+        scroll-margin-top: 96px;
+      }
+
+      .chapter-head {
+        flex-direction: column;
+        gap: 3px;
+        padding-bottom: 10px;
+      }
+
+      .chapter-title {
+        font-size: 1.38rem;
+      }
+
+      .entry {
+        padding: 22px 0 24px;
+      }
+
+      .entry-top {
+        grid-template-columns: 38px 1fr;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+
+      .entry-index {
+        font-size: 1.85rem;
+      }
+
+      .examples {
+        margin-left: 0;
+        gap: 10px;
+      }
+
+      .example-card {
+        padding: 12px 13px;
+      }
+
+      .example-en {
+        font-size: 0.96rem;
+      }
+
+      .example-cn {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="cover-header">
+        <span class="kicker">Curated Travel Vlog Lexicon</span>
+        <h1 class="cover-title">Bangkok &amp; Pattaya<br /><em>Spoken</em> Idioms</h1>
+        <p class="cover-deck">
+          精选泰国 4 天自由行 Vlog 中最真实、高频的 23 组英语口语表达。从羽田机场说走就走、曼谷自驾干饭、格兰岛快艇狂飙到芭提雅夜市奇遇，每条均配有三句日常对话例句。
+        </p>
+
+        <div class="editorial-stats">
+          <div>
+            <div class="stat-num">23</div>
+            <div class="stat-label">Expressions</div>
+          </div>
+          <div>
+            <div class="stat-num">69</div>
+            <div class="stat-label">Spoken Lines</div>
+          </div>
+          <div>
+            <div class="stat-num">04</div>
+            <div class="stat-label">Chapters</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="sticky-bar" aria-label="章节与阅读工具">
+      <div class="toolbar-inner">
+        <div class="chapter-nav" id="chapterNav"></div>
+        <div class="controls">
+          <button class="ctrl-btn" id="voiceModeBtn" type="button" title="切换固定音色或随机美式音色">固定音色</button>
+          <button class="ctrl-btn" id="fontBtn" type="button" title="切换字号">A+</button>
+          <button class="ctrl-btn" id="cnToggleBtn" type="button" title="隐藏或显示中文译文">遮罩中文</button>
+          <button class="ctrl-btn" id="themeBtn" type="button" title="切换深浅色主题">深色</button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="magazineContent"></main>
+
+    <footer class="colophon">
+      <div class="colophon-brand">
+        <strong>Bangkok &amp; Pattaya Spoken English Journal</strong>
+      </div>
+    </footer>
+  </div>
+
+  <div class="tts-toast" id="ttsToast" role="status" aria-live="polite"></div>
+
+  <script>
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("ttsToast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    // 7-Day IndexedDB + In-Memory Audio Cache
+    const TTSCache = {
+      DB_NAME: "tts_audio_cache_v1",
+      STORE_NAME: "audio_clips",
+      DB_VERSION: 1,
+      TTL_MS: 7 * 24 * 60 * 60 * 1000,
+      _dbPromise: null,
+      _memCache: new Map(),
+
+      open() {
+        if (this._dbPromise) return this._dbPromise;
+        if (!("indexedDB" in window)) {
+          this._dbPromise = Promise.resolve(null);
+          return this._dbPromise;
+        }
+        this._dbPromise = new Promise((resolve) => {
+          try {
+            const req = indexedDB.open(this.DB_NAME, this.DB_VERSION);
+            req.onupgradeneeded = (e) => {
+              const db = e.target.result;
+              if (!db.objectStoreNames.contains(this.STORE_NAME)) {
+                const store = db.createObjectStore(this.STORE_NAME, { keyPath: "key" });
+                store.createIndex("expiresAt", "expiresAt", { unique: false });
+              }
+            };
+            req.onsuccess = () => resolve(req.result);
+            req.onerror = () => resolve(null);
+            req.onblocked = () => resolve(null);
+          } catch {
+            resolve(null);
+          }
+        });
+        return this._dbPromise;
+      },
+
+      getSyncUrl(key) {
+        const hit = this._memCache.get(key);
+        if (!hit) return null;
+        if (Date.now() >= hit.expiresAt) {
+          URL.revokeObjectURL(hit.url);
+          this._memCache.delete(key);
+          this.delete(key);
+          return null;
+        }
+        return hit.url;
+      },
+
+      rememberBlob(key, blob, expiresAt) {
+        const prev = this._memCache.get(key);
+        if (prev) URL.revokeObjectURL(prev.url);
+        const url = URL.createObjectURL(blob);
+        this._memCache.set(key, { url, expiresAt });
+        return url;
+      },
+
+      async getUrl(key) {
+        const memUrl = this.getSyncUrl(key);
+        if (memUrl) return memUrl;
+
+        const db = await this.open();
+        if (!db) return null;
+
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(this.STORE_NAME, "readonly");
+            const req = tx.objectStore(this.STORE_NAME).get(key);
+            req.onsuccess = () => {
+              const record = req.result;
+              if (!record || !record.blob) {
+                resolve(null);
+                return;
+              }
+              if (Date.now() >= record.expiresAt) {
+                this.delete(key);
+                resolve(null);
+                return;
+              }
+              resolve(this.rememberBlob(key, record.blob, record.expiresAt));
+            };
+            req.onerror = () => resolve(null);
+          } catch {
+            resolve(null);
+          }
+        });
+      },
+
+      async set(key, blob) {
+        const expiresAt = Date.now() + this.TTL_MS;
+        const url = this.rememberBlob(key, blob, expiresAt);
+
+        const db = await this.open();
+        if (!db) return url;
+
+        try {
+          const tx = db.transaction(this.STORE_NAME, "readwrite");
+          tx.objectStore(this.STORE_NAME).put({
+            key,
+            blob,
+            savedAt: Date.now(),
+            expiresAt
+          });
+        } catch {}
+        return url;
+      },
+
+      async delete(key) {
+        const db = await this.open();
+        if (!db) return;
+        try {
+          const tx = db.transaction(this.STORE_NAME, "readwrite");
+          tx.objectStore(this.STORE_NAME).delete(key);
+        } catch {}
+      },
+
+      async pruneExpired() {
+        const db = await this.open();
+        if (!db) return;
+        try {
+          const tx = db.transaction(this.STORE_NAME, "readwrite");
+          const store = tx.objectStore(this.STORE_NAME);
+          const now = Date.now();
+          const req = store.openCursor();
+          req.onsuccess = (e) => {
+            const cursor = e.target.result;
+            if (!cursor) return;
+            if (cursor.value && cursor.value.expiresAt <= now) {
+              cursor.delete();
+            }
+            cursor.continue();
+          };
+        } catch {}
+      }
+    };
+
+    const TTS = {
+      defaultVoice: "en-US-EricNeural",
+
+      englishVoices: [
+        "en-US-AdamNeural", "en-US-AriaNeural", "en-US-AnaNeural", "en-US-AndrewNeural", "en-US-AvaNeural",
+        "en-US-BrianNeural", "en-US-ChristopherNeural", "en-US-CoraNeural", "en-US-DavisNeural", "en-US-ElizabethNeural",
+        "en-US-EricNeural", "en-US-GuyNeural", "en-US-JennyNeural", "en-US-MichelleNeural", "en-US-RogerNeural",
+        "en-US-SteffanNeural", "en-US-TonyNeural"
+      ],
+
+      apis: [
+        { url: "https://ms-ra-forwarder-for-ifreetime-2.vercel.app/api/aiyue", type: "ms-ra" },
+        { url: "https://libre-tts-nu.vercel.app/api/tts", type: "libre" },
+        { url: "https://ms-ra-forwarder-for-ifreetime-beta-two.vercel.app/api/aiyue", type: "ms-ra" }
+      ],
+
+      _audio: null,
+      _unlocked: false,
+      _playToken: 0,
+      _timer: null,
+      _abortController: null,
+      _timeoutMs: 8000,
+      _silentWav: "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA",
+
+      getAudio() {
+        if (!this._audio) {
+          const audio = document.createElement("audio");
+          audio.id = "custom-tts-audio";
+          audio.preload = "auto";
+          audio.style.display = "none";
+          document.body.appendChild(audio);
+          this._audio = audio;
+        }
+        return this._audio;
+      },
+
+      unlockAudio() {
+        if (this._unlocked) return;
+        const audio = this.getAudio();
+        audio.onerror = null;
+        audio.onended = null;
+        audio.onplaying = null;
+        audio.src = this._silentWav;
+        const p = audio.play();
+        if (p && typeof p.then === "function") {
+          p.then(() => {
+            this._unlocked = true;
+          }).catch(() => {});
+        }
+      },
+
+      getRandomEnVoice() {
+        return this.englishVoices[Math.floor(Math.random() * this.englishVoices.length)];
+      },
+
+      sanitizeText(text) {
+        return String(text || "")
+          .replace(/—/g, ", ")
+          .replace(/\s+/g, " ")
+          .trim();
+      },
+
+      buildUrl(api, text, voice) {
+        const q = encodeURIComponent(text);
+        const v = encodeURIComponent(voice);
+        if (api.type === "ms-ra") {
+          return `${api.url}?text=${q}&voiceName=${v}&speed=0`;
+        }
+        return `${api.url}?t=${q}&v=${v}&r=0&p=0`;
+      },
+
+      stop() {
+        this._playToken++;
+        clearTimeout(this._timer);
+        if (this._abortController) {
+          this._abortController.abort();
+          this._abortController = null;
+        }
+        if (this._audio) {
+          this._audio.onerror = null;
+          this._audio.onended = null;
+          this._audio.onplaying = null;
+          this._audio.pause();
+        }
+        if ("speechSynthesis" in window) {
+          window.speechSynthesis.cancel();
+        }
+      },
+
+      playAudioSrc(src, token, onPlay, onEnd) {
+        return new Promise((resolve) => {
+          if (token !== this._playToken) {
+            resolve(false);
+            return;
+          }
+
+          const audio = this.getAudio();
+          let settled = false;
+
+          const finish = (ok) => {
+            if (settled) return;
+            settled = true;
+            clearTimeout(this._timer);
+            resolve(ok);
+          };
+
+          audio.onerror = () => finish(false);
+          audio.onplaying = () => {
+            if (token !== this._playToken) return;
+            clearTimeout(this._timer);
+            this._unlocked = true;
+            onPlay?.();
+          };
+          audio.onended = () => {
+            if (token !== this._playToken) return;
+            finish(true);
+            onEnd?.();
+          };
+
+          clearTimeout(this._timer);
+          this._timer = setTimeout(() => finish(false), this._timeoutMs);
+
+          audio.src = src;
+          const playPromise = audio.play();
+          if (playPromise && typeof playPromise.catch === "function") {
+            playPromise.catch((err) => {
+              if (err && err.name === "AbortError") return;
+              finish(false);
+            });
+          }
+        });
+      },
+
+      async fetchAudioBlob(src, token) {
+        const controller = new AbortController();
+        this._abortController = controller;
+        const timeoutId = setTimeout(() => controller.abort(), this._timeoutMs);
+
+        try {
+          const res = await fetch(src, {
+            method: "GET",
+            mode: "cors",
+            referrerPolicy: "no-referrer",
+            signal: controller.signal
+          });
+          clearTimeout(timeoutId);
+
+          if (token !== this._playToken || !res.ok) {
+            return { blob: null, timedOut: false };
+          }
+
+          const ct = (res.headers.get("content-type") || "").toLowerCase();
+          if (ct.includes("text/html") || ct.includes("application/json") || ct.includes("text/plain")) {
+            return { blob: null, timedOut: false };
+          }
+
+          const blob = await res.blob();
+          if (token !== this._playToken || !blob || blob.size < 500) {
+            return { blob: null, timedOut: false };
+          }
+
+          return { blob, timedOut: false };
+        } catch (err) {
+          clearTimeout(timeoutId);
+          return { blob: null, timedOut: err && err.name === "AbortError" };
+        } finally {
+          if (this._abortController === controller) {
+            this._abortController = null;
+          }
+        }
+      },
+
+      playLocalFallback(text, token, onPlay, onEnd) {
+        if (token !== this._playToken) return;
+        if (!("speechSynthesis" in window)) {
+          showToast("在线语音节点暂不可用");
+          onEnd?.();
+          return;
+        }
+        showToast("在线 TTS 暂不可用，已切本地语音");
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = "en-US";
+        utter.rate = 0.96;
+        const voices = window.speechSynthesis.getVoices();
+        const preferred =
+          voices.find((v) => v.lang === "en-US" && /Samantha|Google US English|Natural|Aria|Jenny/i.test(v.name)) ||
+          voices.find((v) => v.lang === "en-US");
+        if (preferred) utter.voice = preferred;
+
+        utter.onstart = () => {
+          if (token === this._playToken) onPlay?.();
+        };
+        utter.onend = () => {
+          if (token === this._playToken) onEnd?.();
+        };
+        utter.onerror = () => {
+          if (token === this._playToken) onEnd?.();
+        };
+        window.speechSynthesis.speak(utter);
+      },
+
+      async play(text, voice = this.defaultVoice, callbacks = null) {
+        const cleanText = this.sanitizeText(text);
+        if (!cleanText) return;
+
+        const onPlay = typeof callbacks === "function" ? null : callbacks?.onPlay;
+        const onEnd = typeof callbacks === "function" ? callbacks : callbacks?.onEnd;
+
+        this.stop();
+        const currentToken = this._playToken;
+        const cacheKey = `${voice}::${cleanText}`;
+
+        const syncUrl = TTSCache.getSyncUrl(cacheKey);
+        if (syncUrl) {
+          const played = await this.playAudioSrc(syncUrl, currentToken, onPlay, onEnd);
+          if (played || currentToken !== this._playToken) return;
+        }
+
+        this.unlockAudio();
+
+        const cachedUrl = await TTSCache.getUrl(cacheKey);
+        if (currentToken !== this._playToken) return;
+        if (cachedUrl) {
+          const played = await this.playAudioSrc(cachedUrl, currentToken, onPlay, onEnd);
+          if (played || currentToken !== this._playToken) return;
+          TTSCache.delete(cacheKey);
+        }
+
+        for (let i = 0; i < this.apis.length; i++) {
+          if (currentToken !== this._playToken) return;
+          const src = this.buildUrl(this.apis[i], cleanText, voice);
+
+          const { blob, timedOut } = await this.fetchAudioBlob(src, currentToken);
+          if (currentToken !== this._playToken) return;
+
+          if (blob) {
+            const blobUrl = await TTSCache.set(cacheKey, blob);
+            if (currentToken !== this._playToken) return;
+            const played = await this.playAudioSrc(blobUrl, currentToken, onPlay, onEnd);
+            if (played || currentToken !== this._playToken) return;
+            continue;
+          }
+
+          if (!timedOut) {
+            const directPlayed = await this.playAudioSrc(src, currentToken, onPlay, onEnd);
+            if (directPlayed || currentToken !== this._playToken) return;
+          }
+        }
+
+        this.playLocalFallback(cleanText, currentToken, onPlay, onEnd);
+      }
+    };
+
+    const MAGAZINE_DATA = [
+      {
+        id: "arrival",
+        roman: "I.",
+        title: "Airport & Bangkok Arrival",
+        cn: "机场出发与曼谷初印象",
+        items: [
+          {
+            en: "at the moment",
+            cn: "目前；此时此刻（口语替代 now）",
+            examples: [
+              {
+                en: "Good morning! I'm at Haneda Airport <mark>at the moment</mark> waiting to board.",
+                cn: "早安！我现在人就在羽田机场等登机呢。"
+              },
+              {
+                en: "Sorry, my hands are full <mark>at the moment</mark>—can you grab the boarding pass?",
+                cn: "不好意思我现在两手都拎着东西，你能帮我拿一下登机牌吗？"
+              },
+              {
+                en: "We don't have a solid plan <mark>at the moment</mark>, we're just winging it.",
+                cn: "我们目前还没啥具体计划，就走一步看一步吧。"
+              }
+            ]
+          },
+          {
+            en: "turn into",
+            cn: "变成；结果演变成……",
+            examples: [
+              {
+                en: "I thought I'd stay in Japan for two weeks, and it <mark>turned into</mark> three.",
+                cn: "我本来以为只在日本待两周，结果硬生生变成了三周。"
+              },
+              {
+                en: "A quick coffee stop somehow <mark>turned into</mark> a full-on shopping spree.",
+                cn: "本来只是顺路喝杯咖啡，结果莫名其妙变成了一场大采购。"
+              },
+              {
+                en: "Our chill beach afternoon <mark>turned into</mark> an intense jet ski race.",
+                cn: "我们原本悠闲的海滩下午茶，最后演变成了一场激烈的摩托艇飙车。"
+              }
+            ]
+          },
+          {
+            en: "last minute",
+            cn: "临时抱佛脚；最后一刻才……",
+            examples: [
+              {
+                en: "Literally <mark>last minute</mark>, I got my flight tickets booked yesterday afternoon.",
+                cn: "真的是极限临时起意，我昨天下午才把机票订好。"
+              },
+              {
+                en: "Don't wait until the <mark>last minute</mark> to pack your swimsuit and sunscreen.",
+                cn: "别拖到最后一刻才想起收拾泳衣和防晒霜啊。"
+              },
+              {
+                en: "We made a <mark>last-minute</mark> decision to upgrade to a private speedboat.",
+                cn: "我们临时决定加钱升级成私人快艇。"
+              }
+            ]
+          },
+          {
+            en: "overpack",
+            cn: "行李带太多；过度打包",
+            examples: [
+              {
+                en: "Flying without checked luggage is crazy for me 'cause I <mark>overpack</mark> a lot.",
+                cn: "对我来说不托运直接飞太疯狂了，因为我每次都塞超多行李。"
+              },
+              {
+                en: "I always <mark>overpack</mark> shoes and end up wearing the same sandals every day.",
+                cn: "我每次都带一堆鞋，结果每天穿的还是同一双凉鞋。"
+              },
+              {
+                en: "Try not to <mark>overpack</mark> on the way there, or you won't have space for souvenirs.",
+                cn: "去的时候尽量别塞太满，不然买伴手礼都没地方放了。"
+              }
+            ]
+          },
+          {
+            en: "a quick bite",
+            cn: "随便垫一口；快速吃点东西",
+            examples: [
+              {
+                en: "Let's grab <mark>a quick bite</mark> at the food court before we check in.",
+                cn: "咱们办值机之前先去美食区随便垫一口吧。"
+              },
+              {
+                en: "I only had time for <mark>a quick bite</mark> because we woke up way too late.",
+                cn: "因为起得太晚了，我只来得及胡乱塞两口吃的。"
+              },
+              {
+                en: "Want to stop for <mark>a quick bite</mark> before hitting the night market?",
+                cn: "去逛夜市前要不要先停下来简单吃点东西？"
+              }
+            ]
+          },
+          {
+            en: "make it to ...",
+            cn: "总算赶到/成功抵达……",
+            examples: [
+              {
+                en: "Okay, we <mark>made it to</mark> our gate with plenty of time to spare.",
+                cn: "好啦，我们顺利赶到登机口了，时间还挺充裕。"
+              },
+              {
+                en: "We finally <mark>made it to</mark> the mall and we're literally starving.",
+                cn: "终于杀到商场了，我们现在简直饿到前胸贴后背。"
+              },
+              {
+                en: "Do you think we'll <mark>make it to</mark> the pier before the last ferry leaves?",
+                cn: "你觉得咱们能在最后一班渡轮开走前赶到码头吗？"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "roadtrip",
+        roman: "II.",
+        title: "Temples & Road Trip Bites",
+        cn: "郑王庙换装与公路美食",
+        items: [
+          {
+            en: "...ish",
+            cn: "大约……左右（口语接在时间/数字后）",
+            examples: [
+              {
+                en: "Driving from Bangkok to Pattaya takes about <mark>two-ish</mark> hours.",
+                cn: "从曼谷开车去芭提雅大概要两个小时左右。"
+              },
+              {
+                en: "Let's meet down in the hotel lobby around <mark>seven-ish</mark> tomorrow morning.",
+                cn: "咱们明早七点左右在酒店大堂碰头吧。"
+              },
+              {
+                en: "The dress rental was <mark>two-hundred-baht-ish</mark>, which is honestly a steal.",
+                cn: "租那套泰服大概两百泰铢左右，讲真太划算了。"
+              }
+            ]
+          },
+          {
+            en: "pit stop",
+            cn: "（长途自驾）中途停靠休息/补给站",
+            examples: [
+              {
+                en: "Quick <mark>pit stop</mark> at 7-Eleven for iced Thai tea and road snacks!",
+                cn: "在 7-11 快速停靠补给一下，买点冰泰奶和路上吃的零食！"
+              },
+              {
+                en: "We made a <mark>pit stop</mark> halfway there and stumbled upon a whole street market.",
+                cn: "我们在半路停下来休息，结果意外撞见一整条路边集市。"
+              },
+              {
+                en: "Anyone need a bathroom <mark>pit stop</mark> before we hop back on the highway?",
+                cn: "重新上高速前，有人需要停下来去个洗手间吗？"
+              }
+            ]
+          },
+          {
+            en: "right next to",
+            cn: "紧挨着；就在……旁边",
+            examples: [
+              {
+                en: "There was a cute little local market <mark>right next to</mark> the gas station.",
+                cn: "紧挨着加油站旁边就有一个超可爱的当地小市场。"
+              },
+              {
+                en: "Grab the table <mark>right next to</mark> the water so we get the best breeze.",
+                cn: "去占紧挨着水边那张桌子，那儿吹海风最舒服。"
+              },
+              {
+                en: "Our gate is <mark>right next to</mark> the souvenir shop with the giant Godzilla.",
+                cn: "咱们的登机口就在那家摆着大哥斯拉的纪念品店正旁边。"
+              }
+            ]
+          },
+          {
+            en: "wish I got more",
+            cn: "真后悔没多买/多拿点",
+            examples: [
+              {
+                en: "Those grilled pork skewers were unreal—I seriously <mark>wish I got more</mark>.",
+                cn: "那些烤猪肉串好吃到离谱——我真后悔当时没多买几串。"
+              },
+              {
+                en: "The mango sticky rice vanished in two minutes; <mark>wish we got more</mark>!",
+                cn: "芒果糯米饭两分钟就被炫光了，早知道多点一份！"
+              },
+              {
+                en: "Those cotton tops were only five bucks each, I <mark>wish I got more</mark> colors.",
+                cn: "那件纯棉上衣才五美元一件，真后悔没多挑几个颜色。"
+              }
+            ]
+          },
+          {
+            en: "right in front of",
+            cn: "正对着；就在……正前方",
+            examples: [
+              {
+                en: "Our hotel is <mark>right in front of</mark> the beach—cannot wait for sunrise.",
+                cn: "我们住的酒店正对着海滩，已经等不及要看日出了。"
+              },
+              {
+                en: "Wait, the ocean is <mark>right in front of</mark> us? Look at that pink sunset!",
+                cn: "等等，大海就在咱们正前方吗？快看那片粉色晚霞！"
+              },
+              {
+                en: "The tour bus dropped us off <mark>right in front of</mark> the temple entrance.",
+                cn: "观光车直接把我们放在了寺庙正门口。"
+              }
+            ]
+          },
+          {
+            en: "refreshing",
+            cn: "清凉解渴的；令人神清气爽的",
+            examples: [
+              {
+                en: "After walking in 35-degree heat, this iced Thai milk tea is so <mark>refreshing</mark>.",
+                cn: "顶着 35 度高温走完路，来一口冰泰奶简直太清爽解渴了。"
+              },
+              {
+                en: "Sipping fresh pineapple juice straight out of a pineapple feels super <mark>refreshing</mark>.",
+                cn: "抱着整个菠萝直接吸里面的鲜榨果汁，感觉超级解暑。"
+              },
+              {
+                en: "Taking a quick shower after a sticky beach day is always so <mark>refreshing</mark>.",
+                cn: "在海边黏糊糊玩了一天回来冲个澡，每次都觉得神清气爽。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "pattaya",
+        roman: "III.",
+        title: "Pattaya Nights & Island Hopping",
+        cn: "芭提雅夜色与跳岛狂飙",
+        items: [
+          {
+            en: "wander the streets",
+            cn: "漫无目的地压马路/逛街",
+            examples: [
+              {
+                en: "We've got no plan tonight, so we're just gonna <mark>wander the streets</mark>.",
+                cn: "我们今晚没啥安排，打算就在街上随便溜达逛逛。"
+              },
+              {
+                en: "Sometimes the best food stalls show up when you just <mark>wander the streets</mark>.",
+                cn: "有时候最宝藏的路边摊，就是随便压马路时偶遇的。"
+              },
+              {
+                en: "After dinner we <mark>wandered the streets</mark> for an hour looking for cheap flip-flops.",
+                cn: "吃完晚饭我们在街上逛了一个小时，想买双便宜人字拖。"
+              }
+            ]
+          },
+          {
+            en: "on one's list",
+            cn: "在……的待办/购物清单里",
+            examples: [
+              {
+                en: "Buying beach sandals is definitely <mark>on our list</mark> for tonight.",
+                cn: "买沙滩凉鞋绝对在咱们今晚的必买清单里。"
+              },
+              {
+                en: "The Sanctuary of Truth has been <mark>on my list</mark> ever since I booked the trip.",
+                cn: "自从订了机票，真理寺就一直在我的必去清单上。"
+              },
+              {
+                en: "Trying street-side pad thai was high <mark>on my list</mark> for Pattaya.",
+                cn: "来芭提雅吃一顿路边摊泰式炒河粉，在我的清单里排第一位。"
+              }
+            ]
+          },
+          {
+            en: "look how ...",
+            cn: "快看……有多……（超高频口语感叹）",
+            examples: [
+              {
+                en: "Whoa, <mark>look how clear the water is</mark>—you can see tiny fish swimming!",
+                cn: "哇，快看这海水有多清澈——都能看见小鱼在游！"
+              },
+              {
+                en: "<mark>Look how tall this</mark> temple staircase is, my legs are already shaking.",
+                cn: "你看这寺庙台阶有多高，我腿现在已经开始抖了。"
+              },
+              {
+                en: "<mark>Look how crispy those</mark> fried wonton dumplings came out!",
+                cn: "快看那盘炸云吞有多酥脆！"
+              }
+            ]
+          },
+          {
+            en: "hold on for dear life",
+            cn: "拼命抓紧；吓得死死抓住不放",
+            examples: [
+              {
+                en: "The speedboat hit a huge wave and I was <mark>holding on for dear life</mark>.",
+                cn: "快艇撞上一个大浪，我吓得死死抓着栏杆不放。"
+              },
+              {
+                en: "Sitting in the open back of a tuk-tuk, you really gotta <mark>hold on for dear life</mark>.",
+                cn: "坐在敞篷双条车后排，拐弯时真得拼命抓牢才行。"
+              },
+              {
+                en: "This wooden bridge is super shaky—I'm <mark>holding on for dear life</mark> in hotel slippers.",
+                cn: "这木桥晃得要命，我穿着酒店一次性拖鞋只能拼命抓稳。"
+              }
+            ]
+          },
+          {
+            en: "take a quick dip",
+            cn: "下水泡一下；游个短泳凉快下",
+            examples: [
+              {
+                en: "It's boiling out here—I'm gonna <mark>take a quick dip</mark> in the ocean.",
+                cn: "外面热炸了——我要下海快速泡一圈凉快一下。"
+              },
+              {
+                en: "Leave your camera in the shade and come <mark>take a quick dip</mark> with us!",
+                cn: "把相机放遮阳伞下，快来跟我们下水游两圈！"
+              },
+              {
+                en: "I only meant to <mark>take a quick dip</mark>, then ended up playing in the waves for an hour.",
+                cn: "我本来只想下水沾一下，结果在浪里玩了一个多小时。"
+              }
+            ]
+          },
+          {
+            en: "with ... to spare",
+            cn: "还剩……（时间/余量）刚好赶上",
+            examples: [
+              {
+                en: "We sprinted down the pier and made the boat <mark>with just four minutes to spare</mark>.",
+                cn: "我们一路狂奔冲到码头，卡着只剩四分钟的极限时间赶上了船。"
+              },
+              {
+                en: "The hotel lounge gives free cocktails until seven, and we arrived <mark>with ten minutes to spare</mark>.",
+                cn: "酒店酒廊七点前免费供应鸡尾酒，我们提前十分钟赶到了。"
+              },
+              {
+                en: "Finished packing my carry-on <mark>with barely any room to spare</mark>.",
+                cn: "总算把随身行李塞进去了，里面几乎一点富余空间都不剩。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "markets",
+        roman: "IV.",
+        title: "Markets, Durian & Wooden Wonders",
+        cn: "夜市奇遇、榴莲测评与真理寺",
+        items: [
+          {
+            en: "pass out",
+            cn: "（累得）倒头就睡；直接睡死过去",
+            examples: [
+              {
+                en: "After the night market and holding a giant snake, I <mark>passed out</mark> the second I hit the bed.",
+                cn: "逛完夜市还扛了条大蟒蛇，我一沾床直接累晕睡死过去。"
+              },
+              {
+                en: "We've been walking since 7 a.m., so I'm definitely gonna <mark>pass out</mark> early tonight.",
+                cn: "从早上七点走到现在，我今晚肯定早早倒头就睡。"
+              },
+              {
+                en: "She skipped makeup on the plane and just <mark>passed out</mark> across four empty seats.",
+                cn: "她在飞机上索性没化妆，霸占了四个空座直接呼呼大睡。"
+              }
+            ]
+          },
+          {
+            en: "whole-ass",
+            cn: "（美式俚语加强语气）一整个大……；货真价实的……",
+            examples: [
+              {
+                en: "Walked into Terminal 21 and there's a <mark>whole-ass</mark> Eiffel Tower inside the mall!",
+                cn: "走进 Terminal 21 商场，里面居然立着一整个大埃菲尔铁塔！"
+              },
+              {
+                en: "Forget a tiny stall—this night market has a <mark>whole-ass</mark> airplane parked in the middle.",
+                cn: "别说小摊位了，这夜市正中间居然停着一架真飞机。"
+              },
+              {
+                en: "I literally drank out of a <mark>whole-ass</mark> pineapple on the beach today.",
+                cn: "我今天在沙滩上直接捧着一整个大菠萝喝果汁。"
+              }
+            ]
+          },
+          {
+            en: "... times in a row",
+            cn: "连续……次；接连……回",
+            examples: [
+              {
+                en: "This restaurant won a Michelin Bib Gourmand four <mark>times in a row</mark>!",
+                cn: "这家餐厅连续四年拿下米其林必比登推荐！"
+              },
+              {
+                en: "The golf cart driver looped around the roundabout three <mark>times in a row</mark> just for fun.",
+                cn: "摆渡车司机看我们玩得太开心，绕着环岛连转了三圈。"
+              },
+              {
+                en: "We ended up ordering pad thai three nights <mark>in a row</mark> because it was that good.",
+                cn: "因为太好吃了，我们连着三个晚上都点了泰式炒河粉。"
+              }
+            ]
+          },
+          {
+            en: "spend money on",
+            cn: "花钱买……；在……上花钱",
+            examples: [
+              {
+                en: "The durian latte looks great for Instagram, though I'd never <mark>spend money on</mark> it again.",
+                cn: "这杯榴莲拿铁发 Instagram 挺好看的，但我以后绝对不会再花钱买它了。"
+              },
+              {
+                en: "Why <mark>spend money on</mark> beach slippers when the hotel gives free disposable ones?",
+                cn: "酒店都有免费的一次性拖鞋，干嘛还要花钱买人字拖？"
+              },
+              {
+                en: "I ended up <mark>spending way too much money on</mark> cute tops at that 90s boutique.",
+                cn: "我结果在那家复古小店里花了一大笔钱买可爱上衣。"
+              }
+            ]
+          },
+          {
+            en: "cover up",
+            cn: "遮盖起来；穿得严实些（尊重寺庙礼仪）",
+            examples: [
+              {
+                en: "Because it's a sanctuary, I had to rent a wrap skirt to <mark>cover up</mark> my legs.",
+                cn: "因为这里是神圣的寺庙，我得租一条裹裙把腿遮起来。"
+              },
+              {
+                en: "Bring a light scarf in your bag so you can <mark>cover up</mark> your shoulders inside.",
+                cn: "包里备一条薄丝巾，进去的时候好把肩膀遮一下。"
+              },
+              {
+                en: "I got so sunburned at the beach yesterday that I'm trying to <mark>cover up</mark> today.",
+                cn: "昨天在海边晒伤太严重了，今天我得尽量遮严实点。"
+              }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const speakerSvg = `
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+    `;
+
+    function stripHtml(html) {
+      const tmp = document.createElement("div");
+      tmp.innerHTML = html;
+      return tmp.textContent || tmp.innerText || "";
+    }
+
+    function renderMagazine() {
+      const navEl = document.getElementById("chapterNav");
+      const mainEl = document.getElementById("magazineContent");
+      let counter = 1;
+
+      MAGAZINE_DATA.forEach((chapter, idx) => {
+        const pill = document.createElement("a");
+        pill.className = "nav-pill" + (idx === 0 ? " active" : "");
+        pill.href = `#${chapter.id}`;
+        pill.textContent = `${chapter.roman} ${chapter.cn}`;
+        pill.dataset.target = chapter.id;
+        navEl.appendChild(pill);
+
+        const section = document.createElement("section");
+        section.className = "chapter";
+        section.id = chapter.id;
+
+        let entriesHtml = "";
+        chapter.items.forEach((item) => {
+          const num = String(counter++).padStart(2, "0");
+          const cleanPhrase = item.en
+            .replace(/\.\.\./g, " ")
+            .replace(/one's/g, "my")
+            .replace(/sb\./g, "somebody")
+            .replace(/sth\./g, "something");
+
+          const examplesHtml = item.examples
+            .map((ex) => {
+              const plainText = stripHtml(ex.en).replace(/"/g, "&quot;");
+              return `
+                <div class="example-card">
+                  <div class="example-en-row">
+                    <p class="example-en">${ex.en}</p>
+                    <button class="line-speak" type="button" data-speech="${plainText}" aria-label="朗读例句" title="点击朗读">
+                      ${speakerSvg}
+                    </button>
+                  </div>
+                  <p class="example-cn">${ex.cn}</p>
+                </div>
+              `;
+            })
+            .join("");
+
+          entriesHtml += `
+            <article class="entry">
+              <div class="entry-top">
+                <div class="entry-index">${num}</div>
+                <div class="entry-heading">
+                  <div class="phrase-row">
+                    <h3 class="phrase-en">${item.en}</h3>
+                    <button class="phrase-speak" type="button" data-speech="${cleanPhrase.replace(/"/g, "&quot;")}" aria-label="朗读词组" title="点击朗读">
+                      ${speakerSvg}
+                    </button>
+                  </div>
+                  <div class="phrase-cn">${item.cn}</div>
+                </div>
+              </div>
+              <div class="examples">
+                ${examplesHtml}
+              </div>
+            </article>
+          `;
+        });
+
+        section.innerHTML = `
+          <div class="chapter-head">
+            <div class="chapter-title-wrap">
+              <span class="chapter-roman">${chapter.roman}</span>
+              <h2 class="chapter-title">${chapter.title}</h2>
+            </div>
+            <span class="chapter-cn">${chapter.cn}</span>
+          </div>
+          ${entriesHtml}
+        `;
+
+        mainEl.appendChild(section);
+      });
+    }
+
+    // Speaker Button State Controller
+    let activeSpeakBtn = null;
+    let useRandomVoice = localStorage.getItem("thailand_vlog_random_voice") === "1";
+
+    function resetSpeakBtn(btn) {
+      if (!btn) return;
+      btn.classList.remove("loading", "speaking");
+    }
+
+    function speakText(text, btn) {
+      if (activeSpeakBtn === btn) {
+        TTS.stop();
+        resetSpeakBtn(btn);
+        activeSpeakBtn = null;
+        return;
+      }
+
+      if (activeSpeakBtn) {
+        resetSpeakBtn(activeSpeakBtn);
+      }
+
+      activeSpeakBtn = btn;
+      btn.classList.add("loading");
+
+      const voice = useRandomVoice ? TTS.getRandomEnVoice() : TTS.defaultVoice;
+      TTS.play(text, voice, {
+        onPlay: () => {
+          if (activeSpeakBtn === btn) {
+            btn.classList.remove("loading");
+            btn.classList.add("speaking");
+          }
+        },
+        onEnd: () => {
+          if (activeSpeakBtn === btn) {
+            resetSpeakBtn(btn);
+            activeSpeakBtn = null;
+          }
+        }
+      });
+    }
+
+    // Interactive Controls
+    function setupControls() {
+      const voiceModeBtn = document.getElementById("voiceModeBtn");
+      const themeBtn = document.getElementById("themeBtn");
+      const cnToggleBtn = document.getElementById("cnToggleBtn");
+      const fontBtn = document.getElementById("fontBtn");
+      const htmlEl = document.documentElement;
+
+      const syncVoiceBtn = () => {
+        voiceModeBtn.textContent = useRandomVoice ? "随机音色" : "固定音色";
+        voiceModeBtn.classList.toggle("is-active", useRandomVoice);
+      };
+      syncVoiceBtn();
+
+      voiceModeBtn.addEventListener("click", () => {
+        useRandomVoice = !useRandomVoice;
+        localStorage.setItem("thailand_vlog_random_voice", useRandomVoice ? "1" : "0");
+        syncVoiceBtn();
+        showToast(useRandomVoice ? "已切换为随机美式 Neural 音色" : "已切换为默认音色 (EricNeural)");
+      });
+
+      const savedTheme = localStorage.getItem("thailand_vlog_theme");
+      if (savedTheme === "dark") {
+        htmlEl.setAttribute("data-theme", "dark");
+        themeBtn.textContent = "浅色";
+      }
+
+      themeBtn.addEventListener("click", () => {
+        const isDark = htmlEl.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          htmlEl.removeAttribute("data-theme");
+          themeBtn.textContent = "深色";
+          localStorage.setItem("thailand_vlog_theme", "light");
+        } else {
+          htmlEl.setAttribute("data-theme", "dark");
+          themeBtn.textContent = "浅色";
+          localStorage.setItem("thailand_vlog_theme", "dark");
+        }
+      });
+
+      cnToggleBtn.addEventListener("click", () => {
+        const hidden = document.body.classList.toggle("hide-cn");
+        cnToggleBtn.classList.toggle("is-active", hidden);
+        cnToggleBtn.textContent = hidden ? "显示中文" : "遮罩中文";
+        if (!hidden) {
+          document.querySelectorAll(".example-cn.revealed").forEach((el) => el.classList.remove("revealed"));
+        }
+      });
+
+      const sizes = [16, 18, 20];
+      let sizeIdx = 0;
+      fontBtn.addEventListener("click", () => {
+        sizeIdx = (sizeIdx + 1) % sizes.length;
+        htmlEl.style.setProperty("--base-size", sizes[sizeIdx] + "px");
+        fontBtn.textContent = sizeIdx === 0 ? "A+" : sizeIdx === 1 ? "A++" : "A";
+        fontBtn.classList.toggle("is-active", sizeIdx > 0);
+      });
+
+      document.getElementById("magazineContent").addEventListener("click", (e) => {
+        const speakBtn = e.target.closest("[data-speech]");
+        if (speakBtn) {
+          speakText(speakBtn.dataset.speech, speakBtn);
+          return;
+        }
+        const cnEl = e.target.closest(".example-cn");
+        if (cnEl && document.body.classList.contains("hide-cn")) {
+          cnEl.classList.toggle("revealed");
+        }
+      });
+
+      const pills = Array.from(document.querySelectorAll(".nav-pill"));
+      const chapters = Array.from(document.querySelectorAll(".chapter"));
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              pills.forEach((p) => p.classList.toggle("active", p.dataset.target === entry.target.id));
+            }
+          });
+        },
+        { rootMargin: "-25% 0px -65% 0px" }
+      );
+      chapters.forEach((c) => observer.observe(c));
+    }
+
+    renderMagazine();
+    setupControls();
+    setTimeout(() => TTSCache.pruneExpired(), 1500);
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.getVoices();
+    }
+  </script>
+</body>
+</html>
