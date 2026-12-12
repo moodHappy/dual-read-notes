@@ -1,0 +1,1803 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="referrer" content="no-referrer" />
+  <title>TONIGHT SHOW JOURNAL — 23 Essential Spoken Expressions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F5F0E1;
+      --surface: #FAF7EE;
+      --surface-tint: #E5EBDD;
+      --ink: #1C1E1B;
+      --ink-secondary: #535850;
+      --ink-muted: #848980;
+      --accent: #2C4A3B;
+      --accent-soft: rgba(44, 74, 59, 0.11);
+      --rust: #9A4D36;
+      --rule: rgba(28, 30, 27, 0.14);
+      --rule-strong: rgba(28, 30, 27, 0.72);
+      --mark-bg: #E5EBDD;
+      --mark-ink: #1E3A2C;
+      --shadow: 0 1px 2px rgba(28, 30, 27, 0.04);
+      --font-serif: "Cormorant Garamond", "Georgia", "Songti SC", "Noto Serif SC", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --base-size: 16px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #161816;
+      --surface: #1D201D;
+      --surface-tint: #252B25;
+      --ink: #E8E3D5;
+      --ink-secondary: #A9AEA5;
+      --ink-muted: #767B73;
+      --accent: #8FB39C;
+      --accent-soft: rgba(143, 179, 156, 0.14);
+      --rust: #D4886E;
+      --rule: rgba(232, 227, 213, 0.13);
+      --rule-strong: rgba(232, 227, 213, 0.65);
+      --mark-bg: rgba(143, 179, 156, 0.18);
+      --mark-ink: #C5DFCE;
+      --shadow: none;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: var(--base-size);
+      background: var(--bg);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      transition: background-color 0.28s ease, color 0.28s ease;
+      padding-bottom: env(safe-area-inset-bottom, 24px);
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 24px 72px;
+    }
+
+    /* Masthead */
+    .masthead {
+      padding-top: 28px;
+      padding-bottom: 24px;
+      border-bottom: 3px double var(--rule-strong);
+    }
+
+    .cover-header {
+      padding: 12px 0 8px;
+      text-align: center;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .cover-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem, 7.5vw, 4.4rem);
+      font-weight: 600;
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .cover-title em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .cover-deck {
+      max-width: 560px;
+      margin: 0 auto;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      line-height: 1.7;
+    }
+
+    .editorial-stats {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+      gap: 8px;
+    }
+
+    .stat-num {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .stat-label {
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    /* Sticky Utility Navigation */
+    .sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      margin: 0 -24px 28px;
+      padding: 10px 24px;
+      background: color-mix(in srgb, var(--bg) 90%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .toolbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .chapter-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding: 2px 0;
+    }
+
+    .chapter-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-pill {
+      flex: 0 0 auto;
+      text-decoration: none;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--ink-secondary);
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--rule);
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-pill:hover,
+    .nav-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FAF7EE;
+    }
+
+    [data-theme="dark"] .nav-pill:hover,
+    [data-theme="dark"] .nav-pill.active {
+      color: #161816;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .ctrl-btn {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 500;
+      height: 30px;
+      padding: 0 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .ctrl-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .ctrl-btn.is-active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Section Headers */
+    .chapter {
+      margin-top: 42px;
+      scroll-margin-top: 66px;
+    }
+
+    .chapter:first-of-type {
+      margin-top: 8px;
+    }
+
+    .chapter-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 12px;
+      margin-bottom: 8px;
+      border-bottom: 2px solid var(--rule-strong);
+    }
+
+    .chapter-title-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .chapter-roman {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--rust);
+    }
+
+    .chapter-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .chapter-cn {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    /* Editorial Entry */
+    .entry {
+      padding: 26px 0 28px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .entry:last-child {
+      border-bottom: none;
+    }
+
+    .entry-top {
+      display: grid;
+      grid-template-columns: 54px 1fr;
+      gap: 14px;
+      align-items: start;
+      margin-bottom: 18px;
+    }
+
+    .entry-index {
+      font-family: var(--font-serif);
+      font-size: 2.35rem;
+      font-weight: 500;
+      line-height: 0.88;
+      color: var(--ink-muted);
+      opacity: 0.58;
+      letter-spacing: -0.03em;
+      user-select: none;
+    }
+
+    .entry-heading {
+      min-width: 0;
+    }
+
+    .phrase-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .phrase-en {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 4.2vw, 1.9rem);
+      font-weight: 700;
+      line-height: 1.18;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      word-break: break-word;
+    }
+
+    .phrase-speak,
+    .line-speak {
+      position: relative;
+      flex-shrink: 0;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      border-radius: 50%;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .phrase-speak {
+      width: 34px;
+      height: 34px;
+    }
+
+    .line-speak {
+      margin-top: 2px;
+      width: 30px;
+      height: 30px;
+    }
+
+    .phrase-speak:hover,
+    .line-speak:hover,
+    .phrase-speak.speaking,
+    .line-speak.speaking,
+    .phrase-speak.loading,
+    .line-speak.loading {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .phrase-speak.loading::after,
+    .line-speak.loading::after {
+      content: "";
+      position: absolute;
+      inset: 2px;
+      border-radius: 50%;
+      border: 1.6px solid transparent;
+      border-top-color: var(--accent);
+      animation: ttsSpin 0.8s linear infinite;
+    }
+
+    @keyframes ttsSpin {
+      to { transform: rotate(360deg); }
+    }
+
+    .phrase-speak.speaking,
+    .line-speak.speaking {
+      animation: speakPulse 1.3s ease-in-out infinite;
+    }
+
+    @keyframes speakPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 var(--accent-soft);
+      }
+      50% {
+        box-shadow: 0 0 0 5px transparent;
+      }
+    }
+
+    .phrase-cn {
+      margin-top: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .phrase-cn::before {
+      content: "";
+      display: inline-block;
+      width: 14px;
+      height: 1px;
+      background: var(--rust);
+    }
+
+    /* Examples Column */
+    .examples {
+      margin-left: 68px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .example-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-left: 2.5px solid var(--accent);
+      border-radius: 2px 8px 8px 2px;
+      padding: 13px 16px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .example-card:hover {
+      border-left-color: var(--rust);
+    }
+
+    .example-en-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .example-en {
+      font-size: 0.98rem;
+      line-height: 1.62;
+      color: var(--ink);
+      font-weight: 400;
+    }
+
+    .example-en mark {
+      background: var(--mark-bg);
+      color: var(--mark-ink);
+      font-weight: 600;
+      padding: 1px 5px;
+      border-radius: 3px;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .example-cn {
+      margin-top: 6px;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      transition: filter 0.22s ease, opacity 0.22s ease;
+    }
+
+    /* Hide Chinese Mode (Tap to reveal) */
+    body.hide-cn .example-cn {
+      filter: blur(5px);
+      opacity: 0.32;
+      user-select: none;
+      cursor: pointer;
+    }
+
+    body.hide-cn .example-cn.revealed {
+      filter: none;
+      opacity: 1;
+      user-select: text;
+    }
+
+    /* Colophon Footer */
+    .colophon {
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 3px double var(--rule-strong);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .colophon-brand {
+      display: inline-flex;
+      align-items: baseline;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .colophon strong {
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      font-style: italic;
+      text-transform: none;
+      letter-spacing: 0.02em;
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    .colophon-link {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+      padding-bottom: 1px;
+      font-weight: 500;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .colophon-link:hover {
+      color: var(--rust);
+      border-color: var(--rust);
+    }
+
+    /* Subtle non-intrusive status toast */
+    .tts-toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%) translateY(12px);
+      z-index: 60;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 0.76rem;
+      letter-spacing: 0.03em;
+      padding: 7px 14px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      max-width: calc(100vw - 32px);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .tts-toast.show {
+      opacity: 0.92;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Mobile Optimization */
+    @media (max-width: 640px) {
+      .page {
+        padding: 0 16px 56px;
+      }
+
+      .masthead {
+        padding-top: 20px;
+        padding-bottom: 18px;
+      }
+
+      .cover-header {
+        padding: 8px 0 6px;
+      }
+
+      .cover-deck {
+        font-size: 0.88rem;
+      }
+
+      .sticky-bar {
+        margin: 0 -16px 20px;
+        padding: 9px 16px;
+      }
+
+      .toolbar-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+
+      .controls {
+        justify-content: flex-end;
+      }
+
+      .chapter {
+        margin-top: 34px;
+        scroll-margin-top: 96px;
+      }
+
+      .chapter-head {
+        flex-direction: column;
+        gap: 3px;
+        padding-bottom: 10px;
+      }
+
+      .chapter-title {
+        font-size: 1.38rem;
+      }
+
+      .entry {
+        padding: 22px 0 24px;
+      }
+
+      .entry-top {
+        grid-template-columns: 38px 1fr;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+
+      .entry-index {
+        font-size: 1.85rem;
+      }
+
+      .examples {
+        margin-left: 0;
+        gap: 10px;
+      }
+
+      .example-card {
+        padding: 12px 13px;
+      }
+
+      .example-en {
+        font-size: 0.96rem;
+      }
+
+      .example-cn {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="cover-header">
+        <span class="kicker">Curated Late-Night Talk Lexicon</span>
+        <h1 class="cover-title">Late-Night <em>Banter</em><br />with Emma Myers</h1>
+        <p class="cover-deck">
+          精选吉米肥伦脱口秀专访 Emma Myers 中最地道、自然的美式对话 23 组高频表达。从热场接梗、安利男团到聊聊性格与片场糗事，每一条均配有三句日常口语例句。
+        </p>
+
+        <div class="editorial-stats">
+          <div>
+            <div class="stat-num">23</div>
+            <div class="stat-label">Expressions</div>
+          </div>
+          <div>
+            <div class="stat-num">69</div>
+            <div class="stat-label">Spoken Lines</div>
+          </div>
+          <div>
+            <div class="stat-num">04</div>
+            <div class="stat-label">Chapters</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="sticky-bar" aria-label="章节与阅读工具">
+      <div class="toolbar-inner">
+        <div class="chapter-nav" id="chapterNav"></div>
+        <div class="controls">
+          <button class="ctrl-btn" id="voiceModeBtn" type="button" title="切换固定音色或随机美式音色">固定音色</button>
+          <button class="ctrl-btn" id="fontBtn" type="button" title="切换字号">A+</button>
+          <button class="ctrl-btn" id="cnToggleBtn" type="button" title="隐藏或显示中文译文">遮罩中文</button>
+          <button class="ctrl-btn" id="themeBtn" type="button" title="切换深浅色主题">深色</button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="magazineContent"></main>
+
+    <footer class="colophon">
+      <div class="colophon-brand">
+        <strong>Tonight Show Spoken English Journal</strong>
+        <span aria-hidden="true">·</span>
+        <a
+          class="colophon-link"
+          href="https://youtu.be/vmfqlkWLIDE"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Watch Original Interview ↗</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="tts-toast" id="ttsToast" role="status" aria-live="polite"></div>
+
+  <script>
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("ttsToast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    // 7-Day IndexedDB + In-Memory Audio Cache
+    const TTSCache = {
+      DB_NAME: "tts_audio_cache_v1",
+      STORE_NAME: "audio_clips",
+      DB_VERSION: 1,
+      TTL_MS: 7 * 24 * 60 * 60 * 1000, // 本地缓存 1 周（7 天）
+      _dbPromise: null,
+      _memCache: new Map(),
+
+      open() {
+        if (this._dbPromise) return this._dbPromise;
+        if (!("indexedDB" in window)) {
+          this._dbPromise = Promise.resolve(null);
+          return this._dbPromise;
+        }
+        this._dbPromise = new Promise((resolve) => {
+          try {
+            const req = indexedDB.open(this.DB_NAME, this.DB_VERSION);
+            req.onupgradeneeded = (e) => {
+              const db = e.target.result;
+              if (!db.objectStoreNames.contains(this.STORE_NAME)) {
+                const store = db.createObjectStore(this.STORE_NAME, { keyPath: "key" });
+                store.createIndex("expiresAt", "expiresAt", { unique: false });
+              }
+            };
+            req.onsuccess = () => resolve(req.result);
+            req.onerror = () => resolve(null);
+            req.onblocked = () => resolve(null);
+          } catch {
+            resolve(null);
+          }
+        });
+        return this._dbPromise;
+      },
+
+      getSyncUrl(key) {
+        const hit = this._memCache.get(key);
+        if (!hit) return null;
+        if (Date.now() >= hit.expiresAt) {
+          URL.revokeObjectURL(hit.url);
+          this._memCache.delete(key);
+          this.delete(key);
+          return null;
+        }
+        return hit.url;
+      },
+
+      rememberBlob(key, blob, expiresAt) {
+        const prev = this._memCache.get(key);
+        if (prev) URL.revokeObjectURL(prev.url);
+        const url = URL.createObjectURL(blob);
+        this._memCache.set(key, { url, expiresAt });
+        return url;
+      },
+
+      async getUrl(key) {
+        const memUrl = this.getSyncUrl(key);
+        if (memUrl) return memUrl;
+
+        const db = await this.open();
+        if (!db) return null;
+
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(this.STORE_NAME, "readonly");
+            const req = tx.objectStore(this.STORE_NAME).get(key);
+            req.onsuccess = () => {
+              const record = req.result;
+              if (!record || !record.blob) {
+                resolve(null);
+                return;
+              }
+              if (Date.now() >= record.expiresAt) {
+                this.delete(key);
+                resolve(null);
+                return;
+              }
+              resolve(this.rememberBlob(key, record.blob, record.expiresAt));
+            };
+            req.onerror = () => resolve(null);
+          } catch {
+            resolve(null);
+          }
+        });
+      },
+
+      async set(key, blob) {
+        const expiresAt = Date.now() + this.TTL_MS;
+        const url = this.rememberBlob(key, blob, expiresAt);
+
+        const db = await this.open();
+        if (!db) return url;
+
+        try {
+          const tx = db.transaction(this.STORE_NAME, "readwrite");
+          tx.objectStore(this.STORE_NAME).put({
+            key,
+            blob,
+            savedAt: Date.now(),
+            expiresAt
+          });
+        } catch {}
+        return url;
+      },
+
+      async delete(key) {
+        const db = await this.open();
+        if (!db) return;
+        try {
+          const tx = db.transaction(this.STORE_NAME, "readwrite");
+          tx.objectStore(this.STORE_NAME).delete(key);
+        } catch {}
+      },
+
+      async pruneExpired() {
+        const db = await this.open();
+        if (!db) return;
+        try {
+          const tx = db.transaction(this.STORE_NAME, "readwrite");
+          const store = tx.objectStore(this.STORE_NAME);
+          const now = Date.now();
+          const req = store.openCursor();
+          req.onsuccess = (e) => {
+            const cursor = e.target.result;
+            if (!cursor) return;
+            if (cursor.value && cursor.value.expiresAt <= now) {
+              cursor.delete();
+            }
+            cursor.continue();
+          };
+        } catch {}
+      }
+    };
+
+    const TTS = {
+      defaultVoice: "en-US-EricNeural",
+
+      englishVoices: [
+        "en-US-AdamNeural", "en-US-AriaNeural", "en-US-AnaNeural", "en-US-AndrewNeural", "en-US-AvaNeural",
+        "en-US-BrianNeural", "en-US-ChristopherNeural", "en-US-CoraNeural", "en-US-DavisNeural", "en-US-ElizabethNeural",
+        "en-US-EricNeural", "en-US-GuyNeural", "en-US-JennyNeural", "en-US-MichelleNeural", "en-US-RogerNeural",
+        "en-US-SteffanNeural", "en-US-TonyNeural"
+      ],
+
+      voiceMap: {
+        de: "de-DE-ConradNeural", es: "es-ES-AlvaroNeural", it: "it-IT-DiegoNeural",
+        hi: "hi-IN-MadhurNeural", ko: "ko-KR-SunHiNeural", fr: "fr-FR-DeniseNeural",
+        ru: "ru-RU-DmitryNeural", he: "he-IL-AvriNeural"
+      },
+
+      apis: [
+        { url: "https://ms-ra-forwarder-for-ifreetime-2.vercel.app/api/aiyue", type: "ms-ra" },
+        { url: "https://libre-tts-nu.vercel.app/api/tts", type: "libre" },
+        { url: "https://ms-ra-forwarder-for-ifreetime-beta-two.vercel.app/api/aiyue", type: "ms-ra" }
+      ],
+
+      _audio: null,
+      _unlocked: false,
+      _playToken: 0,
+      _timer: null,
+      _abortController: null,
+      _timeoutMs: 8000,
+      _silentWav: "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA",
+
+      getAudio() {
+        if (!this._audio) {
+          const audio = document.createElement("audio");
+          audio.id = "custom-tts-audio";
+          audio.preload = "auto";
+          audio.style.display = "none";
+          document.body.appendChild(audio);
+          this._audio = audio;
+        }
+        return this._audio;
+      },
+
+      unlockAudio() {
+        if (this._unlocked) return;
+        const audio = this.getAudio();
+        audio.onerror = null;
+        audio.onended = null;
+        audio.onplaying = null;
+        audio.src = this._silentWav;
+        const p = audio.play();
+        if (p && typeof p.then === "function") {
+          p.then(() => {
+            this._unlocked = true;
+          }).catch(() => {});
+        }
+      },
+
+      getRandomEnVoice() {
+        return this.englishVoices[Math.floor(Math.random() * this.englishVoices.length)];
+      },
+
+      sanitizeText(text) {
+        return String(text || "")
+          .replace(/—/g, ", ")
+          .replace(/\s+/g, " ")
+          .trim();
+      },
+
+      buildUrl(api, text, voice) {
+        const q = encodeURIComponent(text);
+        const v = encodeURIComponent(voice);
+        if (api.type === "ms-ra") {
+          return `${api.url}?text=${q}&voiceName=${v}&speed=0`;
+        }
+        return `${api.url}?t=${q}&v=${v}&r=0&p=0`;
+      },
+
+      stop() {
+        this._playToken++;
+        clearTimeout(this._timer);
+        if (this._abortController) {
+          this._abortController.abort();
+          this._abortController = null;
+        }
+        if (this._audio) {
+          this._audio.onerror = null;
+          this._audio.onended = null;
+          this._audio.onplaying = null;
+          this._audio.pause();
+        }
+        if ("speechSynthesis" in window) {
+          window.speechSynthesis.cancel();
+        }
+      },
+
+      playAudioSrc(src, token, onPlay, onEnd) {
+        return new Promise((resolve) => {
+          if (token !== this._playToken) {
+            resolve(false);
+            return;
+          }
+
+          const audio = this.getAudio();
+          let settled = false;
+
+          const finish = (ok) => {
+            if (settled) return;
+            settled = true;
+            clearTimeout(this._timer);
+            resolve(ok);
+          };
+
+          audio.onerror = () => finish(false);
+          audio.onplaying = () => {
+            if (token !== this._playToken) return;
+            clearTimeout(this._timer);
+            this._unlocked = true;
+            onPlay?.();
+          };
+          audio.onended = () => {
+            if (token !== this._playToken) return;
+            finish(true);
+            onEnd?.();
+          };
+
+          clearTimeout(this._timer);
+          this._timer = setTimeout(() => finish(false), this._timeoutMs);
+
+          audio.src = src;
+          const playPromise = audio.play();
+          if (playPromise && typeof playPromise.catch === "function") {
+            playPromise.catch((err) => {
+              if (err && err.name === "AbortError") return;
+              finish(false);
+            });
+          }
+        });
+      },
+
+      async fetchAudioBlob(src, token) {
+        const controller = new AbortController();
+        this._abortController = controller;
+        const timeoutId = setTimeout(() => controller.abort(), this._timeoutMs);
+
+        try {
+          const res = await fetch(src, {
+            method: "GET",
+            mode: "cors",
+            referrerPolicy: "no-referrer",
+            signal: controller.signal
+          });
+          clearTimeout(timeoutId);
+
+          if (token !== this._playToken || !res.ok) {
+            return { blob: null, timedOut: false };
+          }
+
+          const ct = (res.headers.get("content-type") || "").toLowerCase();
+          if (ct.includes("text/html") || ct.includes("application/json") || ct.includes("text/plain")) {
+            return { blob: null, timedOut: false };
+          }
+
+          const blob = await res.blob();
+          if (token !== this._playToken || !blob || blob.size < 500) {
+            return { blob: null, timedOut: false };
+          }
+
+          return { blob, timedOut: false };
+        } catch (err) {
+          clearTimeout(timeoutId);
+          return { blob: null, timedOut: err && err.name === "AbortError" };
+        } finally {
+          if (this._abortController === controller) {
+            this._abortController = null;
+          }
+        }
+      },
+
+      playLocalFallback(text, token, onPlay, onEnd) {
+        if (token !== this._playToken) return;
+        if (!("speechSynthesis" in window)) {
+          showToast("在线语音节点暂不可用");
+          onEnd?.();
+          return;
+        }
+        showToast("在线 TTS 暂不可用，已切本地语音");
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = "en-US";
+        utter.rate = 0.96;
+        const voices = window.speechSynthesis.getVoices();
+        const preferred =
+          voices.find((v) => v.lang === "en-US" && /Samantha|Google US English|Natural|Aria|Jenny/i.test(v.name)) ||
+          voices.find((v) => v.lang === "en-US");
+        if (preferred) utter.voice = preferred;
+
+        utter.onstart = () => {
+          if (token === this._playToken) onPlay?.();
+        };
+        utter.onend = () => {
+          if (token === this._playToken) onEnd?.();
+        };
+        utter.onerror = () => {
+          if (token === this._playToken) onEnd?.();
+        };
+        window.speechSynthesis.speak(utter);
+      },
+
+      async play(text, voice = this.defaultVoice, callbacks = null) {
+        const cleanText = this.sanitizeText(text);
+        if (!cleanText) return;
+
+        const onPlay = typeof callbacks === "function" ? null : callbacks?.onPlay;
+        const onEnd = typeof callbacks === "function" ? callbacks : callbacks?.onEnd;
+
+        this.stop();
+        const currentToken = this._playToken;
+        const cacheKey = `${voice}::${cleanText}`;
+
+        const syncUrl = TTSCache.getSyncUrl(cacheKey);
+        if (syncUrl) {
+          const played = await this.playAudioSrc(syncUrl, currentToken, onPlay, onEnd);
+          if (played || currentToken !== this._playToken) return;
+        }
+
+        this.unlockAudio();
+
+        const cachedUrl = await TTSCache.getUrl(cacheKey);
+        if (currentToken !== this._playToken) return;
+        if (cachedUrl) {
+          const played = await this.playAudioSrc(cachedUrl, currentToken, onPlay, onEnd);
+          if (played || currentToken !== this._playToken) return;
+          TTSCache.delete(cacheKey);
+        }
+
+        for (let i = 0; i < this.apis.length; i++) {
+          if (currentToken !== this._playToken) return;
+          const src = this.buildUrl(this.apis[i], cleanText, voice);
+
+          const { blob, timedOut } = await this.fetchAudioBlob(src, currentToken);
+          if (currentToken !== this._playToken) return;
+
+          if (blob) {
+            const blobUrl = await TTSCache.set(cacheKey, blob);
+            if (currentToken !== this._playToken) return;
+            const played = await this.playAudioSrc(blobUrl, currentToken, onPlay, onEnd);
+            if (played || currentToken !== this._playToken) return;
+            continue;
+          }
+
+          if (!timedOut) {
+            const directPlayed = await this.playAudioSrc(src, currentToken, onPlay, onEnd);
+            if (directPlayed || currentToken !== this._playToken) return;
+          }
+        }
+
+        this.playLocalFallback(cleanText, currentToken, onPlay, onEnd);
+      }
+    };
+
+    const MAGAZINE_DATA = [
+      {
+        id: "warmup",
+        roman: "I.",
+        title: "Warm-Up & Quick Banter",
+        cn: "寒暄热场与轻松接梗",
+        items: [
+          {
+            en: "that's what I'm talking about",
+            cn: "这才对味儿嘛；就得这样；太赞了",
+            examples: [
+              {
+                en: "Free iced lattes and an early Friday? Yeah, <mark>that's what I'm talking about</mark>!",
+                cn: "免费冰拿铁加上周五提前下班？对嘛，这才叫生活！"
+              },
+              {
+                en: "You finally scored front-row concert tickets—<mark>that's what I'm talking about</mark>!",
+                cn: "你总算抢到演唱会前排票了——就得这样才爽嘛！"
+              },
+              {
+                en: "Extra crispy fries right out of the fryer? Oh man, <mark>that's what I'm talking about</mark>.",
+                cn: "刚出锅的超酥脆薯条？天哪，要的就是这个味儿。"
+              }
+            ]
+          },
+          {
+            en: "thank you for having me",
+            cn: "谢谢你邀请我来做客；感谢款待",
+            examples: [
+              {
+                en: "Dinner was unreal—seriously, <mark>thank you for having me</mark> over tonight.",
+                cn: "晚饭太绝了——真的非常谢谢你今晚叫我过来吃饭。"
+              },
+              {
+                en: "It was so fun chatting on your podcast, <mark>thank you for having me</mark>!",
+                cn: "来你们播客聊天太开心了，谢谢邀请我！"
+              },
+              {
+                en: "<mark>Thank you for having me</mark> stay the weekend; I'll strip the bedsheets before I head out.",
+                cn: "谢谢你收留我过周末，走之前我把床单拆下来。"
+              }
+            ]
+          },
+          {
+            en: "work out for the best",
+            cn: "结果反倒是最好的安排；挺圆满",
+            examples: [
+              {
+                en: "I was bummed I missed that earlier gig, though honestly it all <mark>worked out for the best</mark>.",
+                cn: "错过前面那个活儿我还挺郁闷的，但说真的，现在看来反倒是最好的安排。"
+              },
+              {
+                en: "My roommate ended up being super chill, so the random pairing <mark>worked out for the best</mark>.",
+                cn: "新室友性格超随和，随机分配结果反而特别圆满。"
+              },
+              {
+                en: "Don't sweat it too much—stuff like this usually <mark>works out for the best</mark> anyway.",
+                cn: "别太焦虑啦，这种事到头来一般都会往好的方向发展。"
+              }
+            ]
+          },
+          {
+            en: "I knew it",
+            cn: "我就说吧；我早料到了",
+            examples: [
+              {
+                en: "Look, Mom's tearing up in the front row already—<mark>I knew it</mark>!",
+                cn: "快看，我妈在前排已经开始抹眼泪了——我就知道！"
+              },
+              {
+                en: "<mark>I knew it</mark>! You totally hid the last chocolate cookie behind the coffee tin.",
+                cn: "我就说吧！最后一块巧克力曲奇果然被你藏咖啡罐后面了。"
+              },
+              {
+                en: "Wait, you two actually went to the same high school? <mark>I knew it</mark> sounded familiar!",
+                cn: "等等，你俩居然上的是同一所高中？我就说怎么听着这么耳熟！"
+              }
+            ]
+          },
+          {
+            en: "I'm being serious",
+            cn: "我没开玩笑；我是认真的",
+            examples: [
+              {
+                en: "Stop laughing, <mark>I'm being serious</mark>—they actually sent us to werewolf boot camp!",
+                cn: "别笑啦，我是认真的——剧组真的送我们去参加狼人特训营了！"
+              },
+              {
+                en: "No, <mark>I'm being serious</mark>, that corner taco truck beats every fancy restaurant downtown.",
+                cn: "真没跟你开玩笑，拐角那家卷饼餐车吊打市中心所有高档餐厅。"
+              },
+              {
+                en: "Wait, are you messing with me or <mark>are you being serious</mark> right now?",
+                cn: "等等，你是在逗我玩，还是这会儿真没开玩笑？"
+              }
+            ]
+          },
+          {
+            en: "you'd think",
+            cn: "你可能会这么以为（但其实并不是）",
+            examples: [
+              {
+                en: "“Wait, you're an introvert? Shouldn't you be super quiet?” — “<mark>You'd think</mark>, right?”",
+                cn: "“什么，你是内向性格？那你不该特安静吗？”——“一般人都会这么想，对吧？”"
+              },
+              {
+                en: "<mark>You'd think</mark> a band named Seventeen would have seventeen members, but nope, there's thirteen.",
+                cn: "你可能会以为叫 Seventeen 的团有十七个人，其实不是，只有十三个。"
+              },
+              {
+                en: "<mark>You'd think</mark> I'd remember my umbrella by now, yet I get drenched every single week.",
+                cn: "按理说我早该长记性带伞了，结果还是每周都被淋成落汤鸡。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "fandom",
+        roman: "II.",
+        title: "Fandom & Deep Dives",
+        cn: "安利入坑与沉浸爱好",
+        items: [
+          {
+            en: "be into sth.",
+            cn: "迷上某事物；很喜欢、热衷于",
+            examples: [
+              {
+                en: "How long have you <mark>been into</mark> K-pop? Feels like you know every choreography by heart.",
+                cn: "你入坑 K-pop 多久啦？感觉每支舞的编舞你都倒背如流。"
+              },
+              {
+                en: "I used to hate running, yet lately I'<mark>m really into</mark> early-morning jogs by the river.",
+                cn: "我以前可讨厌跑步了，但最近特迷恋大清早去河边慢跑。"
+              },
+              {
+                en: "She's not super <mark>into</mark> horror movies, so let's pick a comedy for tonight.",
+                cn: "她不太感冒恐怖片，今晚咱们还是选部喜剧吧。"
+              }
+            ]
+          },
+          {
+            en: "it's a whole thing",
+            cn: "说来话长；这里面门道/讲究可多了",
+            examples: [
+              {
+                en: "Thirteen members, three units, one team—honestly, <mark>it's a whole thing</mark>, let me break it down.",
+                cn: "十三名成员、三个小分队、一个大团——说来话长，我给你捋一捋。"
+              },
+              {
+                en: "Don't get me started on my morning pour-over coffee routine—<mark>it's a whole thing</mark>.",
+                cn: "别提我早上那套手冲咖啡流程了，讲究可多着呢。"
+              },
+              {
+                en: "Getting tickets for that festival requires three browsers and a prayer; <mark>it's a whole thing</mark>.",
+                cn: "抢那个音乐节的票得同时开三个浏览器外加祈祷，简直是大工程。"
+              }
+            ]
+          },
+          {
+            en: "I'm in",
+            cn: "算我一个；我入坑了；我加入",
+            examples: [
+              {
+                en: "Okay, that math actually makes sense—alright, <mark>I'm in</mark>, send me their best track.",
+                cn: "行吧，这算法居然还挺有道理——算我入坑了，把他家最好听的歌发我。"
+              },
+              {
+                en: "Midnight ramen run after we wrap up? Say less, <mark>I'm in</mark>.",
+                cn: "收工后半夜去吃拉面？别说了，算我一个。"
+              },
+              {
+                en: "If someone else handles the driving, <mark>I'm totally in</mark> for a weekend road trip.",
+                cn: "只要有人负责开车，周末自驾游我百分百参加。"
+              }
+            ]
+          },
+          {
+            en: "can't get enough of",
+            cn: "对……欲罢不能；怎么看/吃都不腻",
+            examples: [
+              {
+                en: "That new mystery show just blew up—literally everyone <mark>can't get enough of</mark> it.",
+                cn: "那部新悬疑剧彻底爆了，简直所有人都在疯狂上头追剧。"
+              },
+              {
+                en: "I <mark>can't get enough of</mark> this upbeat track; I've had it on repeat all week.",
+                cn: "这首欢快的歌我听得欲罢不能，一整周都在单曲循环。"
+              },
+              {
+                en: "My dog <mark>can't get enough of</mark> those peanut butter treats—he sits by the jar all day.",
+                cn: "我家狗对那种花生酱零食上瘾得很，一整天守在罐子旁边。"
+              }
+            ]
+          },
+          {
+            en: "going into sth.",
+            cn: "在刚接触……时；进入某事之前",
+            examples: [
+              {
+                en: "Did you know much about the original comics <mark>going into</mark> the audition?",
+                cn: "去试镜之前，你对原著漫画了解多吗？"
+              },
+              {
+                en: "<mark>Going into</mark> this week, I thought it'd be chill, and then five deadlines hit at once.",
+                cn: "这周刚开始的时候我还以为能挺轻松，结果五个截止日期一块儿砸过来。"
+              },
+              {
+                en: "Honestly, I had zero expectations <mark>going into</mark> that indie movie, and it blew me away.",
+                cn: "说真的，看那部独立电影前我压根没抱期待，结果直接被惊艳到了。"
+              }
+            ]
+          },
+          {
+            en: "dive into sth.",
+            cn: "一头扎进……；深入钻研/了解",
+            examples: [
+              {
+                en: "Once I got the part, I <mark>dove into</mark> all the old cartoons and watched every episode.",
+                cn: "一拿到角色，我就一头扎进老版动画里，把每一集都刷完了。"
+              },
+              {
+                en: "Grab your notebook and let's <mark>dive into</mark> the itinerary before flights get pricier.",
+                cn: "拿上本子，趁机票还没涨价咱们赶紧把行程细化一下。"
+              },
+              {
+                en: "Careful—if you <mark>dive into</mark> mechanical keyboards, your wallet is never gonna recover.",
+                cn: "小心啊——一旦一头扎进客制化机械键盘的坑，你钱包可就别想缓过来了。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "vibes",
+        roman: "III.",
+        title: "Roles, Personality & Presence",
+        cn: "性格特质与驾驭感",
+        items: [
+          {
+            en: "come naturally to sb.",
+            cn: "对某人来说驾轻就熟；天生就会、毫不费力",
+            examples: [
+              {
+                en: "Small talk at huge parties just doesn't <mark>come naturally to me</mark>—I'd rather pet the host's cat.",
+                cn: "在大型派对上寒暄对我来说真不拿手，我宁愿去撸主人的猫。"
+              },
+              {
+                en: "She's only been skating for a month, yet balancing on the board <mark>comes naturally to her</mark>.",
+                cn: "她才学滑板一个月，但在板子上找平衡简直像天生的。"
+              },
+              {
+                en: "Playing the bubbly roommate <mark>came way more naturally to me</mark> than the deadpan goth vibe.",
+                cn: "演元气满满的室友比演面无表情的哥特风对我来说顺手多了。"
+              }
+            ]
+          },
+          {
+            en: "have sth. in common with",
+            cn: "和……有共同点",
+            examples: [
+              {
+                en: "Being a total optimist is pretty much the only thing I <mark>have in common with</mark> my character.",
+                cn: "天生乐天派基本是我和这个角色唯一的共同点了。"
+              },
+              {
+                en: "Turns out I <mark>have a ton in common with</mark> our new neighbor—we even follow the same niche bands.",
+                cn: "没想到我跟新邻居共同话题超多，连关注的小众乐队都一样。"
+              },
+              {
+                en: "Wait, what do a spreadsheet nerd and a skydiver <mark>have in common</mark>?",
+                cn: "等等，一个表格控和一个跳伞狂魔能有啥共同点？"
+              }
+            ]
+          },
+          {
+            en: "pull it off",
+            cn: "驾驭得住；撑得起来；办得漂亮",
+            examples: [
+              {
+                en: "I love bright neon sweaters on other people, I just don't think I could <mark>pull it off</mark>.",
+                cn: "看别人穿荧光色毛衣觉得好好看，但我真觉得自己驾驭不住。"
+              },
+              {
+                en: "Cooking a five-course meal in a tiny dorm kitchen? No idea how you <mark>pulled it off</mark>.",
+                cn: "在那么小的宿舍厨房做出五道大菜？真不知道你怎么办到的。"
+              },
+              {
+                en: "She tried bangs on a whim and somehow <mark>pulled them off</mark> effortlessly.",
+                cn: "她一时兴起剪了个刘海，结果莫名其妙驾驭得特别好看。"
+              }
+            ]
+          },
+          {
+            en: "get sb. into the ... spirit",
+            cn: "让某人进入……状态；调动起某种氛围",
+            examples: [
+              {
+                en: "Putting up fairy lights in November always <mark>gets me into the holiday spirit</mark>.",
+                cn: "十一月把小串灯挂起来，总能让我瞬间进入过节的氛围。"
+              },
+              {
+                en: "The coach had us do silly warm-up drills just to <mark>get everyone into the team spirit</mark>.",
+                cn: "教练让我们做搞笑的热身动作，就是为了把大家的团队氛围调动起来。"
+              },
+              {
+                en: "Nothing <mark>gets you into the autumn spirit</mark> faster than a hot cinnamon latte.",
+                cn: "没有什么比一杯热肉桂拿铁更能让人瞬间感受到秋日氛围的了。"
+              }
+            ]
+          },
+          {
+            en: "for a living",
+            cn: "当饭吃；作为职业/靠这个谋生",
+            examples: [
+              {
+                en: "Wait, people actually run werewolf movement workshops <mark>for a living</mark>?",
+                cn: "等等，真的有人专门靠办狼人动作特训班吃饭吗？"
+              },
+              {
+                en: "Imagine traveling around the world reviewing tiny ramen shops <mark>for a living</mark>.",
+                cn: "想象一下靠满世界打卡小巷拉面店当饭吃是什么体验。"
+              },
+              {
+                en: "Whenever strangers ask what I do <mark>for a living</mark>, I still struggle to sum it up in one sentence.",
+                cn: "每次陌生人问我是干哪行的，我还是很难一句话讲明白。"
+              }
+            ]
+          },
+          {
+            en: "nail it",
+            cn: "完美搞定；发挥满分；演绝了",
+            examples: [
+              {
+                en: "You looked nervous backstage, yet the second the camera rolled, you <mark>nailed it</mark>.",
+                cn: "你在后台看着还挺紧张的，结果镜头一开，发挥得简直满分。"
+              },
+              {
+                en: "First time making homemade dumplings from scratch and we totally <mark>nailed it</mark>!",
+                cn: "头一回从头自己擀皮包饺子，居然被咱们完美拿捏了！"
+              },
+              {
+                en: "Take a deep breath before your presentation tomorrow—you're gonna <mark>nail it</mark>.",
+                cn: "明天上台展示前深呼吸一下——你绝对能稳稳拿下。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "quirks",
+        roman: "IV.",
+        title: "On-Set Chaos & Daily Quirks",
+        cn: "片场糗事与日常吐槽",
+        items: [
+          {
+            en: "on all fours",
+            cn: "四肢着地；趴在地上（手脚并用）",
+            examples: [
+              {
+                en: "Picture ten grown adults sprinting across a gym floor <mark>on all fours</mark> for rehearsal.",
+                cn: "想象一下十个成年人排练时四肢着地在体育馆地板上狂奔的画面。"
+              },
+              {
+                en: "I dropped my earring under the couch and had to crawl around <mark>on all fours</mark> with a flashlight.",
+                cn: "我耳环滚沙发底下了，只好打着手电筒趴在地上满地找。"
+              },
+              {
+                en: "My toddler refuses to walk today—he's zooming down the hallway <mark>on all fours</mark> like a puppy.",
+                cn: "我家娃今天死活不肯好好走路，像只小狗一样在走廊里手脚并用飞爬。"
+              }
+            ]
+          },
+          {
+            en: "make sure sth. is legit",
+            cn: "确认这事靠不靠谱；核实是不是真的",
+            examples: [
+              {
+                en: "Hold on, let me ask your mom just to <mark>make sure this story is legit</mark>!",
+                cn: "等一下，我得问问你妈，确认一下这故事是不是真事儿！"
+              },
+              {
+                en: "Always check the reviews first to <mark>make sure the site is legit</mark> before typing your card in.",
+                cn: "输银行卡号之前一定先看评价，确认这网站靠不靠谱。"
+              },
+              {
+                en: "That concert ticket price looks way too cheap—let's double-check to <mark>make sure it's legit</mark>.",
+                cn: "那张演唱会门票便宜得离谱，咱们再核实一下是不是真票吧。"
+              }
+            ]
+          },
+          {
+            en: "half dead",
+            cn: "半死不活；累瘫了；看着没精打采",
+            examples: [
+              {
+                en: "Don't mind my face—I'm always <mark>half dead</mark> before my first cup of coffee.",
+                cn: "别介意我这副表情——喝第一杯咖啡前我永远都是半死不活的。"
+              },
+              {
+                en: "We walked thirty thousand steps today, so everyone's <mark>half dead</mark> on the hotel sofa.",
+                cn: "今天走了三万步，现在大家全像散了架一样瘫在酒店沙发上。"
+              },
+              {
+                en: "Why do I look <mark>half dead</mark> in every single passport photo I've ever taken?",
+                cn: "为什么我拍过的每一张护照照片里，自己看起来都像刚熬完三个大夜？"
+              }
+            ]
+          },
+          {
+            en: "not a hugger",
+            cn: "不习惯拥抱的人（不想有肢体接触）",
+            examples: [
+              {
+                en: "Whoa, okay, <mark>not a hugger</mark>—got it! Let's stick to a fist bump.",
+                cn: "哇哦好吧，你不喜欢拥抱——明白！那咱以后碰个拳就行。"
+              },
+              {
+                en: "I'm <mark>not really a hugger</mark> when I first meet people, so a quick wave works great for me.",
+                cn: "刚认识人的时候我不太习惯抱抱，挥个手打招呼就挺好。"
+              },
+              {
+                en: "My cat is definitely <mark>not a hugger</mark>; pick him up for two seconds and he's outta there.",
+                cn: "我家猫绝对不爱让人抱，刚抱起来两秒钟就挣扎着溜了。"
+              }
+            ]
+          },
+          {
+            en: "break out into hives",
+            cn: "浑身起荨麻疹；过敏起满身红疹",
+            examples: [
+              {
+                en: "She hates bright pink so much she jokes she'll <mark>break out into hives</mark> if she touches it.",
+                cn: "她讨厌亮粉色讨厌到开玩笑说碰一下就会浑身起疹子。"
+              },
+              {
+                en: "Last time I tried a new laundry detergent, I <mark>broke out into hives</mark> all over my arms.",
+                cn: "上次换了款新洗衣液，我两条胳膊全过敏起了一片红疹。"
+              },
+              {
+                en: "I swear I almost <mark>break out into hives</mark> every time my boss says “quick Friday meeting.”",
+                cn: "我发誓每次老板一说“周五开个短会”，我都快应激到浑身起疹子了。"
+              }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const speakerSvg = `
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+    `;
+
+    function stripHtml(html) {
+      const tmp = document.createElement("div");
+      tmp.innerHTML = html;
+      return tmp.textContent || tmp.innerText || "";
+    }
+
+    function renderMagazine() {
+      const navEl = document.getElementById("chapterNav");
+      const mainEl = document.getElementById("magazineContent");
+      let counter = 1;
+
+      MAGAZINE_DATA.forEach((chapter, idx) => {
+        const pill = document.createElement("a");
+        pill.className = "nav-pill" + (idx === 0 ? " active" : "");
+        pill.href = `#${chapter.id}`;
+        pill.textContent = `${chapter.roman} ${chapter.cn}`;
+        pill.dataset.target = chapter.id;
+        navEl.appendChild(pill);
+
+        const section = document.createElement("section");
+        section.className = "chapter";
+        section.id = chapter.id;
+
+        let entriesHtml = "";
+        chapter.items.forEach((item) => {
+          const num = String(counter++).padStart(2, "0");
+          const cleanPhrase = item.en
+            .replace(/\.\.\./g, " ")
+            .replace(/sb\./g, "somebody")
+            .replace(/sth\./g, "something");
+
+          const examplesHtml = item.examples
+            .map((ex) => {
+              const plainText = stripHtml(ex.en).replace(/"/g, "&quot;");
+              return `
+                <div class="example-card">
+                  <div class="example-en-row">
+                    <p class="example-en">${ex.en}</p>
+                    <button class="line-speak" type="button" data-speech="${plainText}" aria-label="朗读例句" title="点击朗读">
+                      ${speakerSvg}
+                    </button>
+                  </div>
+                  <p class="example-cn">${ex.cn}</p>
+                </div>
+              `;
+            })
+            .join("");
+
+          entriesHtml += `
+            <article class="entry">
+              <div class="entry-top">
+                <div class="entry-index">${num}</div>
+                <div class="entry-heading">
+                  <div class="phrase-row">
+                    <h3 class="phrase-en">${item.en}</h3>
+                    <button class="phrase-speak" type="button" data-speech="${cleanPhrase.replace(/"/g, "&quot;")}" aria-label="朗读词组" title="点击朗读">
+                      ${speakerSvg}
+                    </button>
+                  </div>
+                  <div class="phrase-cn">${item.cn}</div>
+                </div>
+              </div>
+              <div class="examples">
+                ${examplesHtml}
+              </div>
+            </article>
+          `;
+        });
+
+        section.innerHTML = `
+          <div class="chapter-head">
+            <div class="chapter-title-wrap">
+              <span class="chapter-roman">${chapter.roman}</span>
+              <h2 class="chapter-title">${chapter.title}</h2>
+            </div>
+            <span class="chapter-cn">${chapter.cn}</span>
+          </div>
+          ${entriesHtml}
+        `;
+
+        mainEl.appendChild(section);
+      });
+    }
+
+    // Speaker Button State Controller
+    let activeSpeakBtn = null;
+    let useRandomVoice = localStorage.getItem("tonightshow_random_voice") === "1";
+
+    function resetSpeakBtn(btn) {
+      if (!btn) return;
+      btn.classList.remove("loading", "speaking");
+    }
+
+    function speakText(text, btn) {
+      if (activeSpeakBtn === btn) {
+        TTS.stop();
+        resetSpeakBtn(btn);
+        activeSpeakBtn = null;
+        return;
+      }
+
+      if (activeSpeakBtn) {
+        resetSpeakBtn(activeSpeakBtn);
+      }
+
+      activeSpeakBtn = btn;
+      btn.classList.add("loading");
+
+      const voice = useRandomVoice ? TTS.getRandomEnVoice() : TTS.defaultVoice;
+      TTS.play(text, voice, {
+        onPlay: () => {
+          if (activeSpeakBtn === btn) {
+            btn.classList.remove("loading");
+            btn.classList.add("speaking");
+          }
+        },
+        onEnd: () => {
+          if (activeSpeakBtn === btn) {
+            resetSpeakBtn(btn);
+            activeSpeakBtn = null;
+          }
+        }
+      });
+    }
+
+    // Interactive Controls
+    function setupControls() {
+      const voiceModeBtn = document.getElementById("voiceModeBtn");
+      const themeBtn = document.getElementById("themeBtn");
+      const cnToggleBtn = document.getElementById("cnToggleBtn");
+      const fontBtn = document.getElementById("fontBtn");
+      const htmlEl = document.documentElement;
+
+      const syncVoiceBtn = () => {
+        voiceModeBtn.textContent = useRandomVoice ? "随机音色" : "固定音色";
+        voiceModeBtn.classList.toggle("is-active", useRandomVoice);
+      };
+      syncVoiceBtn();
+
+      voiceModeBtn.addEventListener("click", () => {
+        useRandomVoice = !useRandomVoice;
+        localStorage.setItem("tonightshow_random_voice", useRandomVoice ? "1" : "0");
+        syncVoiceBtn();
+        showToast(useRandomVoice ? "已切换为随机美式 Neural 音色" : "已切换为默认音色 (EricNeural)");
+      });
+
+      const savedTheme = localStorage.getItem("tonightshow_theme");
+      if (savedTheme === "dark") {
+        htmlEl.setAttribute("data-theme", "dark");
+        themeBtn.textContent = "浅色";
+      }
+
+      themeBtn.addEventListener("click", () => {
+        const isDark = htmlEl.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          htmlEl.removeAttribute("data-theme");
+          themeBtn.textContent = "深色";
+          localStorage.setItem("tonightshow_theme", "light");
+        } else {
+          htmlEl.setAttribute("data-theme", "dark");
+          themeBtn.textContent = "浅色";
+          localStorage.setItem("tonightshow_theme", "dark");
+        }
+      });
+
+      cnToggleBtn.addEventListener("click", () => {
+        const hidden = document.body.classList.toggle("hide-cn");
+        cnToggleBtn.classList.toggle("is-active", hidden);
+        cnToggleBtn.textContent = hidden ? "显示中文" : "遮罩中文";
+        if (!hidden) {
+          document.querySelectorAll(".example-cn.revealed").forEach((el) => el.classList.remove("revealed"));
+        }
+      });
+
+      const sizes = [16, 18, 20];
+      let sizeIdx = 0;
+      fontBtn.addEventListener("click", () => {
+        sizeIdx = (sizeIdx + 1) % sizes.length;
+        htmlEl.style.setProperty("--base-size", sizes[sizeIdx] + "px");
+        fontBtn.textContent = sizeIdx === 0 ? "A+" : sizeIdx === 1 ? "A++" : "A";
+        fontBtn.classList.toggle("is-active", sizeIdx > 0);
+      });
+
+      document.getElementById("magazineContent").addEventListener("click", (e) => {
+        const speakBtn = e.target.closest("[data-speech]");
+        if (speakBtn) {
+          speakText(speakBtn.dataset.speech, speakBtn);
+          return;
+        }
+        const cnEl = e.target.closest(".example-cn");
+        if (cnEl && document.body.classList.contains("hide-cn")) {
+          cnEl.classList.toggle("revealed");
+        }
+      });
+
+      const pills = Array.from(document.querySelectorAll(".nav-pill"));
+      const chapters = Array.from(document.querySelectorAll(".chapter"));
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              pills.forEach((p) => p.classList.toggle("active", p.dataset.target === entry.target.id));
+            }
+          });
+        },
+        { rootMargin: "-25% 0px -65% 0px" }
+      );
+      chapters.forEach((c) => observer.observe(c));
+    }
+
+    renderMagazine();
+    setupControls();
+    setTimeout(() => TTSCache.pruneExpired(), 1500);
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.getVoices();
+    }
+  </script>
+</body>
+</html>
